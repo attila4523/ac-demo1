@@ -1,0 +1,11 @@
+{
+  "name": "node-hello-world",
+  "version": "1.0.0",
+  "description": "A basic Node.js HTTP server that returns Hello World, fully containerized with Docker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "license": "ISC"
+}
